@@ -13,6 +13,14 @@
   <Debug>true</Debug>
 </MarketplaceConfiguration>
 ```
+**Configuration options:**
+* `ApiUrl` - Url to Web API of your Marketplace Web
+* `ApiKey` - Web API access key, global admin has it in dashboard
+* `WebSocketsUrl` - Url to the websockets server
+* `ProductRerfreshMiliseconds` - The refresh time of fetching last purchased products for the server from Marketplace-Web
+* `TimeoutMiliseconds` - The timeout time of all MarketplacePlugin web requests
+* `MessageColor` - The default color of all MarketPlugin translation messages
+* `Debug` - If enabled it displays more log message in console
 ### Default translations
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
