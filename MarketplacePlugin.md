@@ -1,0 +1,28 @@
+### Default configuration
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<MarketplaceConfiguration xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ApiUrl>https://localhost:5001/api</ApiUrl>
+  <ApiKey>f215ab5d-e761-415e-b2de-f97db5069977</ApiKey>
+  <WebSocketUrl>ws://localhost:5001/ws</WebSocketUrl>
+  <ServerId>0</ServerId>
+  <WebSocketsReconnectDelayMiliseconds>5000</WebSocketsReconnectDelayMiliseconds>
+  <ProductsRefreshMiliseconds>60000</ProductsRefreshMiliseconds>
+  <TimeoutMiliseconds>3000</TimeoutMiliseconds>
+  <MessageColor>yellow</MessageColor>
+  <Debug>true</Debug>
+</MarketplaceConfiguration>
+```
+### Default translations
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<Translations xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Translation Id="ClaimInvalid" Value="Invalid usage. Use: /claim ID" />
+  <Translation Id="ClaimAlready" Value="You have already claimed this order or it's not yours!" />
+  <Translation Id="ClaimSuccess" Value="Successfully claimed your {0} of order {1}!" />
+  <Translation Id="SellInvalid" Value="Invalid usage. Use: /sell price" />
+  <Translation Id="SellSuccess" Value="Successfully put your {0} on sale for {1}!" />
+  <Translation Id="SellTimeout" Value="Timeout, Try again later. {0} returned" />
+  <Translation Id="SellLimit" Value="You have reached the limit of maximum active sellings. {0} returned" />
+</Translations>
+```
