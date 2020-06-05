@@ -26,3 +26,8 @@
   <Translation Id="SellLimit" Value="You have reached the limit of maximum active sellings. {0} returned" />
 </Translations>
 ```
+### Commands
+* `/sell <price>` - Opens a vault like storage, where player has to drag and drop one item, which then goes on sale for specified `<price>`.
+* `/claim <id>` - Claims the market item with specified `<id>` if player got it bought and not claimed earlier.
+### Permissions
+`sell`, `claim`
