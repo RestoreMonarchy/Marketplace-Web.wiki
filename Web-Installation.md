@@ -8,5 +8,5 @@ This will download the latest of [Marketplace-Web](https://hub.docker.com/r/rest
 
 
 ```sh
-docker run --name Marketplace-Web -p 5035:80 -e MSSQL_CONNECTION_STRING="Server=address;Database=db;User Id=user;Password=password;" -e ADMIN_STEAMID="76561198285897058" restoremonarchy/marketplace-dev
+docker run --name Marketplace-Web -p 5035:80 -e MSSQL_CONNECTION_STRING="Server=localhost;Database=database;User Id=user;Password=password;" -e ADMIN_STEAMID="YOUR_STEAMID" restoremonarchy/marketplace-web
 ```
