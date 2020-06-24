@@ -1,4 +1,4 @@
-### Install Docker
+### Install Docker (optional)
 https://docs.docker.com/engine/install
 ### Install SQL Server Express
 SQL Server is required for Marketplace, it uses it. 
