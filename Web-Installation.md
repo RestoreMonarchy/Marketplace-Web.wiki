@@ -1,4 +1,17 @@
-## With Docker
+### Install Docker
+
+
+
+
+### Install SQL Server Express
+SQL Server is required for Marketplace, it uses it. 
+#### With Docker
+https://docs.microsoft.com/en-us/sql/linux/quickstart-install-connect-docker
+#### Without Docker
+*Linux* https://docs.microsoft.com/en-us/sql/linux/sql-server-linux-setup  
+*Windows* https://docs.microsoft.com/en-us/sql/database-engine/install-windows/install-sql-server
+### Install Marketplace-Web
+#### With Docker
 You can easily install Marketplace-Web on any OS using Docker.
 Once you have Docker installed on your server, execute the command:
 ```sh
